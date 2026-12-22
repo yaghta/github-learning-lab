@@ -4,7 +4,7 @@ Welcome to your interactive GitHub learning experience! This repo is designed to
 
 ## What You'll Learn
 
-### Level 1: Pull Requests (PRs)
+### Level 1: Pull Requests (PR's)
 - What PRs are and why they matter
 - Creating a PR from a branch
 - Reviewing and merging PRs
